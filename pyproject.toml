@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sec30-server-alloc-pipeline"
+version = "0.1.0"
+description = "Multi-stage Server allocation pipeline with accuracy, latency, size, throughput, consistency, robustness, determinism and observability targets"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
